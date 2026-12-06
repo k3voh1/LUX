@@ -49,7 +49,7 @@ python practice.py   # prints all answers for Sections B, C and D
 
 ## Sample output
 
-```
+
 ### Section A: Mama Mboga shop assistant
 ![Shop assistant output](images/Shop_py_results.png)
 
@@ -57,11 +57,10 @@ python practice.py   # prints all answers for Sections B, C and D
 ![Arithmetic output](images/practice_py_result_1.png)
 
 ### Section C: String methods
-![String methods output](practice_py_result_1.png)
+![String methods output](images/practice_py_result_1.png)
 
-### Section D: M-Pesa message reader
+### Section D: M-Pesa reader output
 ![M-Pesa reader output](images/Mpesa_output.png)
-```
 
 ## Notes
 
