@@ -1,3 +1,4 @@
+# SECTION B
 boda_trip_cost = 150
 
 print(f"The cost of three trips is KES {boda_trip_cost * 3} ")
@@ -117,16 +118,3 @@ print(f"Code: {transaction_code}\n"
       f"Cost: {transaction_cost}, ({transaction_cost_percentage}%)\n"
       f"Before: {balance_before}\n"
       f"After: {new_balance}\n")
-# print(mpesa_message.find("1,250.00"))
-# sent_amount = mpesa_message[22:30]
-# print(sent_amount)
-# sent_amount = float(sent_amount.replace(",", ""))
-# print(sent_amount, type(sent_amount))
-#
-# print(mpesa_message.find("JOHN"))
-# recipient_name = mpesa_message[39:49].title()
-# print(recipient_name)
-#
-# print(mpesa_message.find("Ksh3,480.50."))
-# print(mpesa_message.find("Ksh3,480.50."))
-# print(mpesa_message[49:])
