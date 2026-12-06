@@ -17,9 +17,9 @@ This submission contains my solutions to the Python practice exercises on variab
 ├── practice.py
 ├── README.md
 └── images/
-    ├── practice py result 1.png
+    ├── practice_py_result_1.png
     ├── Mpesa_output.png
-    └── Shop py results.png
+    └── Shop_py_results.png
 ```
 
 ## Contents
