@@ -5,13 +5,13 @@ print(f"The cost of three trips is KES {boda_trip_cost * 3} ")
 
 bill_cost = 2350
 cost_per_person =  bill_cost / 4
-print(f"KES {cost_per_person}")
+print(f"Bill cost per person is KES {cost_per_person}")
 
 cost_per_person =  bill_cost // 4
-print(f"KES {cost_per_person}")
+print(f"Bill cost per person is KES {cost_per_person}")
 
 cost_left =  bill_cost % 4
-print(f"KES {cost_left}")
+print(f"Bill cost left is KES {cost_left}")
 
 chapatis = 47
 chapatis_per_bag = 6

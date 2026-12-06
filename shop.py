@@ -8,7 +8,7 @@ shop_items = {
     "Garlic" : "KES 25",
 }
 
-customer_name = input("Please enter your name:")
+customer_name = input("Please enter your name: ")
 print(f"Karibu, {customer_name}")
 
 customer_order = input("Please enter your order:")
